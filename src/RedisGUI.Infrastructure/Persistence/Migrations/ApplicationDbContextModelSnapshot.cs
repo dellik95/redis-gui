@@ -36,6 +36,11 @@ namespace RedisGUI.Infrastructure.Persistence.Migrations
                     b.Property<int>("DatabaseNumber")
                         .HasColumnType("int");
 
+                    b.Property<bool>("IsAvailable")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("tinyint(1)")
+                        .HasDefaultValue(false);
+
                     b.Property<string>("ServerHost")
                         .IsRequired()
                         .HasMaxLength(256)
