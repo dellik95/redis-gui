@@ -75,6 +75,7 @@ public static class DependencyInjection
 		services.AddScoped<IRedisSeedDataService, RedisSeedDataService>();
 		services.AddScoped<IRedisCliService, RedisCliService>();
 		services.AddScoped<IRedisDiagnosticsService, RedisDiagnosticsService>();
+		services.AddScoped<IRedisMemoryInspector, RedisMemoryInspector>();
 		services.AddScoped<IRedisValueService, RedisValueService>();
 		services.AddSingleton<RedisMessagingService>();
 		services.AddSingleton<RedisMessagingMetricsCollector>();

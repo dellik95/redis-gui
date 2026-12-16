@@ -696,6 +696,14 @@ export class StorageValuesListComponent {
     });
   }
 
+  async openMemoryAnalyzer(): Promise<void> {
+    const { MemoryAnalyzerComponent } = await import('../memory-analyzer/memory-analyzer.component');
+    this.dialog.open(MemoryAnalyzerComponent, {
+      width: '950px', maxWidth: '96vw', maxHeight: '90vh',
+      data: { connectionId: this.connectionId(), database: this.selectedDb(), pattern: this.searchPattern() }
+    });
+  }
+
   async importData(): Promise<void> {
     const { ImportDialogComponent } = await import('../import/import-dialog.component');
     const dialogRef = this.dialog.open(ImportDialogComponent, {

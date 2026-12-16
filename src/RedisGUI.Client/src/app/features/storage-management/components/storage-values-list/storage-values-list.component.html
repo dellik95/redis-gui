@@ -27,6 +27,10 @@
         (importData)="importData()"
         (clearSelection)="selection.clear()"
       ></app-bulk-actions-toolbar>
+      <button class="btn-secondary" (click)="openMemoryAnalyzer()" matTooltip="Sample key memory usage by pattern">
+        <mat-icon>memory</mat-icon>
+        <span>Memory Analyzer</span>
+      </button>
       <button
         class="btn-secondary seed-btn"
         (click)="seedDemoData()"
