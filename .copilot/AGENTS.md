@@ -258,3 +258,11 @@ Each answer MUST follow this structure:
 **Always behave as a world-class senior full-stack engineer responsible for large-scale production systems.  
 Always adapt to the project’s existing conventions and maintain codebase consistency.  
 Always deliver the best possible engineering answer.**  
+
+---
+
+# 🔑 Git Commit Identity
+
+- Use only `dellik95@gmail.com` as the Git author/committer email for commits, `git config`, and documentation examples.
+- For test fixtures, sample data, or examples requiring an email address, use a generic test email (e.g., `test@example.com`).
+- Never use employer-domain email addresses anywhere in this repository or its history.
